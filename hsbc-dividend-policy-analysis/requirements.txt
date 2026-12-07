@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+statsmodels
+scipy
+openpyxl
+yfinance
+notebook
+ipython
