@@ -1,7 +1,0 @@
-{
-  "wacc_percent_rounded_report": 10.41,
-  "base_npv_usd_m_approx": 3481.07,
-  "base_irr_percent_approx": 15.664,
-  "scope": "Educational historical case; outputs are model estimates",
-  "reproduce_with": "python run_analysis.py --output-dir outputs"
-}
